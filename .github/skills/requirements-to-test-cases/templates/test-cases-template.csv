@@ -1,0 +1,8 @@
+"Test ID","Title","Requirement ID","Priority","Type","Technique","Preconditions","Step No","Action","Test Data","Expected Result"
+"TC001","Example: Valid login","REQ-001","High","Positive","Use Case Testing","User account exists; user is not logged in","1","Navigate to login page","","Login form displayed"
+"TC001","Example: Valid login","REQ-001","High","Positive","Use Case Testing","User account exists; user is not logged in","2","Enter username","testuser@example.com","Email field populated"
+"TC001","Example: Valid login","REQ-001","High","Positive","Use Case Testing","User account exists; user is not logged in","3","Enter password","ValidPass123","Password field masked; visible after toggle"
+"TC001","Example: Valid login","REQ-001","High","Positive","Use Case Testing","User account exists; user is not logged in","4","Click Sign In","","User logged in; redirected to dashboard"
+"TC002","Empty username field","REQ-001","High","Negative","Equivalence Partitioning","User is on login page","1","Leave username empty; enter password","password=ValidPass123","Error message: Username is required"
+"TC002","Empty username field","REQ-001","High","Negative","Equivalence Partitioning","User is on login page","2","Click Sign In button","","Form not submitted; error persists"
+"TC003","Login timeout - boundary","REQ-002","Medium","Boundary","Boundary Value Analysis","User logged in; session expires at timestamp X","1","Wait until session expiration time + 1 second","timestamp=expiry+1s","User session terminated; redirected to login with message"

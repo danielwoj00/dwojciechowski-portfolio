@@ -1,0 +1,8 @@
+# Agent Skills - output directories and local files
+qa-output/
+*.log
+.DS_Store
+node_modules/
+*.env
+.env.local
+session-state/
